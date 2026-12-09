@@ -41,6 +41,11 @@ Saya Muhamad Raditya Novandrian dengan NIM 2508283 mengerjakan TP-10 dalam mata 
 - **Data Binding:** Menggunakan placeholder `{{...}}` (seperti `{{content}}`, `{{rows}}`, `{{name}}`) yang dibaca oleh ViewModel melalui `file_get_contents()` dan diganti menggunakan `str_replace()`.
 
 ## Penjelasan Alur Program
-Aplikasi dimulai dari `index.php` yang membaca parameter `page` (`pokemon`, `trainer`, `type`, `region`) untuk memilih ViewModel aktif, serta parameter `action` (`index`, `create`, `store`, `edit`, `update`, `delete`) untuk menjalankan proses CRUD. Seluruh query SQL menggunakan PDO Prepared Statements, input numerik dikonversi ke `(int)`, dan data yang ditampilkan ke HTML disanitasi menggunakan `htmlspecialchars()`. Antarmuka menampilkan navigasi tab di bagian atas untuk berpindah antar tabel (`Pokémons`, `Trainers`, `Types`, `Regions`), lengkap dengan fitur crud di setiap halaman.
+Aplikasi dimulai dari `index.php` yang membaca parameter `page` (`pokemon`, `trainer`, `type`, `region`) untuk memilih ViewModel aktif, serta parameter `action` (`index`, `create`, `store`, `edit`, `update`, `delete`) untuk menjalankan proses CRUD. Seluruh query SQL menggunakan PDO Prepared Statements, input numerik dikonversi ke `(int)`. Antarmuka menampilkan navigasi tab di bagian atas untuk berpindah antar tabel (`Pokémons`, `Trainers`, `Types`, `Regions`), lengkap dengan fitur crud di setiap halaman.
 
 ## Dokumentasi (Video)
+
+
+https://github.com/user-attachments/assets/3f02dc7d-92a3-45c4-9ffa-9016b792de43
+
+
