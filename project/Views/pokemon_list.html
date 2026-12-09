@@ -1,0 +1,20 @@
+<!-- Table view displaying all Pokémons; rows are populated by PokemonViewModel::index() -->
+<div class="top-bar">
+    <h2>Pokémon List</h2>
+    <a href="index.php?page=pokemon&action=create" class="btn btn-primary">+ Add Pokémon</a>
+</div>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Level</th>
+            <th>Element Type</th>
+            <th>Trainer</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{rows}}
+    </tbody>
+</table>

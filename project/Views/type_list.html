@@ -1,0 +1,18 @@
+<!-- Table view displaying all Element Types; rows are populated by TypeViewModel::index() -->
+<div class="top-bar">
+    <h2>Element Types</h2>
+    <a href="index.php?page=type&action=create" class="btn btn-primary">+ Add Type</a>
+</div>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Type Name</th>
+            <th>Badge Preview</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{rows}}
+    </tbody>
+</table>

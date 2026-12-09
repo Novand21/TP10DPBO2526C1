@@ -1,0 +1,18 @@
+<!-- Table view displaying all Regions; rows are populated by RegionViewModel::index() -->
+<div class="top-bar">
+    <h2>Regions</h2>
+    <a href="index.php?page=region&action=create" class="btn btn-primary">+ Add Region</a>
+</div>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Region Name</th>
+            <th>Resident Professor</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{rows}}
+    </tbody>
+</table>

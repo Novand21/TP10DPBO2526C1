@@ -1,0 +1,19 @@
+<!-- Table view displaying all Trainers; rows are populated by TrainerViewModel::index() -->
+<div class="top-bar">
+    <h2>Trainer List</h2>
+    <a href="index.php?page=trainer&action=create" class="btn btn-primary">+ Add Trainer</a>
+</div>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Trainer Name</th>
+            <th>Gym Badges</th>
+            <th>Home Region</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{rows}}
+    </tbody>
+</table>

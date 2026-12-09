@@ -1,0 +1,16 @@
+<!-- Shared Create/Edit form for Regions; placeholders are bound by RegionViewModel::showForm() -->
+<div class="top-bar">
+    <h2>{{form_title}}</h2>
+    <a href="index.php?page=region" class="btn btn-secondary">Back</a>
+</div>
+<form action="{{form_action}}" method="POST">
+    <div class="form-group">
+        <label for="name">Region Name</label>
+        <input type="text" id="name" name="name" value="{{name}}" required>
+    </div>
+    <div class="form-group">
+        <label for="professor">Resident Professor</label>
+        <input type="text" id="professor" name="professor" value="{{professor}}" required>
+    </div>
+    <button type="submit" class="btn btn-primary">{{submit_label}}</button>
+</form>
